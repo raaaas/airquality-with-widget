@@ -1,4 +1,5 @@
 # 🍃 WiFi Air Quality Monitor (MQ-135)
+![Generated Image November 27, 2025 - 7_04PM](https://github.com/user-attachments/assets/28d5d5b8-a03a-4d94-92b9-ef5a54b4482f)
 
 A real-time IoT Air Quality monitor powered by an **ESP8266** and an **MQ-135 sensor**. This project includes a web dashboard, a Linux desktop widget, and an iOS Home Screen widget.
 
